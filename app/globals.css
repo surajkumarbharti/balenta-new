@@ -1,0 +1,180 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import url('https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:wght@300;400;500;600&display=swap');
+
+:root {
+  /* ── Brand colors ── */
+  --teal:   #00b896;
+  --teal2:  #00c9a7;
+  --sky:    #0ea5c9;
+  --gold:   #f59e0b;
+
+  /* ── Light theme surfaces ── */
+  --bg:       #ffffff;
+  --bg2:      #f4f8ff;
+  --bg3:      #eaf1fb;
+  --surface:  #ffffff;
+  --surface2: #f0f6ff;
+
+  /* ── Text ── */
+  --text-primary:   #0f1f3d;
+  --text-secondary: #3d5280;
+  --text-muted:     #6b82a8;
+
+  /* ── Borders ── */
+  --border:   rgba(0, 184, 150, 0.20);
+  --border-h: rgba(0, 184, 150, 0.50);
+  --border-ui: rgba(14, 42, 100, 0.10);
+}
+
+html { scroll-behavior: smooth; }
+
+body {
+  background: var(--bg);
+  color: var(--text-primary);
+  font-family: 'DM Sans', system-ui, sans-serif;
+  overflow-x: hidden;
+}
+
+h1, h2, h3, h4, h5 {
+  font-family: 'Syne', system-ui, sans-serif;
+  font-weight: 800;
+  line-height: 1.1;
+  color: var(--text-primary);
+}
+
+p { color: var(--text-secondary); }
+
+@layer components {
+  .container-wide {
+    @apply max-w-7xl mx-auto px-4 sm:px-6 lg:px-8;
+  }
+
+  /* Gradient text */
+  .grad-text {
+    background: linear-gradient(135deg, #00b896 0%, #0ea5c9 60%, #6366f1 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+
+  /* Section tag */
+  .stag {
+    @apply inline-block text-[0.67rem] font-bold tracking-[2px] uppercase;
+    color: var(--teal);
+    background: rgba(0, 184, 150, 0.10);
+    border: 1px solid rgba(0, 184, 150, 0.28);
+    @apply px-3 py-1 rounded-full mb-3;
+  }
+
+  /* Buttons */
+  .btn-primary {
+    @apply inline-flex items-center gap-2 font-semibold text-sm rounded-full px-6 py-3 cursor-pointer transition-all duration-200;
+    background: linear-gradient(135deg, #00b896, #0ea5c9);
+    color: #ffffff;
+    box-shadow: 0 4px 18px rgba(0,184,150,0.28);
+  }
+  .btn-primary:hover {
+    @apply -translate-y-0.5;
+    box-shadow: 0 10px 32px rgba(0,184,150,0.38);
+  }
+
+  .btn-outline {
+    @apply inline-flex items-center gap-2 font-semibold text-sm rounded-full px-6 py-3 cursor-pointer transition-all duration-200;
+    background: transparent;
+    color: var(--text-primary);
+    border: 1.5px solid var(--border-ui);
+  }
+  .btn-outline:hover {
+    border-color: var(--teal);
+    color: var(--teal);
+    @apply -translate-y-0.5;
+  }
+
+  /* Card */
+  .card-dark {
+    background: var(--surface);
+    border: 1px solid var(--border-ui);
+    box-shadow: 0 2px 16px rgba(14,42,100,0.07);
+    @apply rounded-2xl;
+  }
+  .card-dark:hover {
+    border-color: var(--border);
+    box-shadow: 0 6px 28px rgba(0,184,150,0.12);
+  }
+
+  /* Nav link */
+  .nav-link {
+    @apply flex items-center gap-1 px-3 text-sm font-medium transition-colors duration-200 cursor-pointer whitespace-nowrap;
+    color: var(--text-secondary);
+    height: 64px;
+  }
+  .nav-link:hover { color: var(--teal); }
+
+  /* Mega menu item */
+  .mega-item {
+    @apply flex items-center gap-2 px-2 py-[7px] rounded-lg text-[0.78rem] transition-all duration-200 cursor-pointer;
+    color: var(--text-secondary);
+  }
+  .mega-item:hover {
+    background: rgba(0,184,150,0.08);
+    color: var(--teal);
+    @apply pl-3;
+  }
+
+  /* FAQ */
+  .faq-item {
+    background: var(--surface2);
+    border: 1px solid var(--border-ui);
+    @apply rounded-xl overflow-hidden transition-all duration-200;
+  }
+  .faq-item.open {
+    background: rgba(0,184,150,0.04);
+    border-color: rgba(0,184,150,0.30);
+  }
+
+  /* Reveal animation */
+  .reveal {
+    opacity: 0;
+    transform: translateY(24px);
+    transition: opacity 0.6s ease, transform 0.6s ease;
+  }
+  .reveal.visible {
+    opacity: 1;
+    transform: none;
+  }
+
+  /* Ticker */
+  .ticker-track {
+    display: flex;
+    gap: 10px;
+    animation: ticker 30s linear infinite;
+    width: max-content;
+  }
+  .ticker-track:hover { animation-play-state: paused; }
+
+  @keyframes ticker {
+    to { transform: translateX(-50%); }
+  }
+
+  /* Grid background - subtle for light theme */
+  .grid-bg::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background-image:
+      linear-gradient(rgba(0,184,150,0.07) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(0,184,150,0.07) 1px, transparent 1px);
+    background-size: 60px 60px;
+    mask-image: radial-gradient(ellipse 80% 70% at 50% 50%, #000 20%, transparent 75%);
+    pointer-events: none;
+    z-index: 0;
+  }
+
+  /* Progress bar fill */
+  .bar-fill {
+    transition: width 2s ease;
+  }
+}
