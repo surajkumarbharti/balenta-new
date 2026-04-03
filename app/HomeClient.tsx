@@ -51,7 +51,7 @@ export default function HomeClient() {
 
         <div className="relative z-10 max-w-3xl">
           {/* Badge */}
-          <div className="inline-flex items-center gap-2 text-[0.68rem] font-bold tracking-wide uppercase px-4 py-1.5 rounded-full mb-6"
+          <div className="inline-flex items-center gap-2 text-[0.68rem] font-bold tracking-wide uppercase px-4 py-1.5 rounded-full mb-8 mt-4"
             style={{ color: '#00b896', background: 'rgba(0,184,150,0.10)', border: '1px solid rgba(0,184,150,0.24)' }}>
             <span className="w-1.5 h-1.5 rounded-full bg-[#00b896] animate-pulse" />
             AI-Powered Accounting Platform
@@ -76,14 +76,14 @@ export default function HomeClient() {
         </div>
 
         {/* Stats */}
-        <div className="relative z-10 mt-14 w-full max-w-2xl rounded-2xl overflow-hidden flex flex-wrap"
+        {/* <div className="relative z-10 mt-14 w-full max-w-2xl rounded-2xl overflow-hidden flex flex-wrap"
           style={{ background: 'rgba(255,255,255,0.85)', backdropFilter: 'blur(12px)', border: '1px solid rgba(14,42,100,0.10)', animation: 'fadeUp 0.7s ease 0.3s both' }}>
           {STATS.map((s, i) => (
             <div key={i} className={`flex-1 min-w-[130px] ${i < STATS.length - 1 ? 'border-r border-[rgba(14,42,100,0.10)]' : ''}`}>
               <StatBox n={(s.prefix || '') + s.value + s.suffix} label={s.label} />
             </div>
           ))}
-        </div>
+        </div> */}
 
         {/* Dashboard mockup */}
         <div className="relative z-10 mt-12 w-full max-w-3xl" style={{ animation: 'fadeUp 0.7s ease 0.4s both' }}>

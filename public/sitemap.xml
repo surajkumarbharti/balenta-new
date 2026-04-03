@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+
+  <url><loc>https://balenta.com/</loc><lastmod>2026-04-01</lastmod><changefreq>weekly</changefreq><priority>1.00</priority></url>
+  <url><loc>https://balenta.com/about</loc><lastmod>2026-04-01</lastmod><changefreq>monthly</changefreq><priority>0.80</priority></url>
+  <url><loc>https://balenta.com/pricing</loc><lastmod>2026-04-01</lastmod><changefreq>weekly</changefreq><priority>0.90</priority></url>
+  <url><loc>https://balenta.com/contact</loc><lastmod>2026-04-01</lastmod><changefreq>monthly</changefreq><priority>0.90</priority></url>
+  <url><loc>https://balenta.com/ai</loc><lastmod>2026-04-01</lastmod><changefreq>monthly</changefreq><priority>0.70</priority></url>
+  <url><loc>https://balenta.com/trust</loc><lastmod>2026-04-01</lastmod><changefreq>monthly</changefreq><priority>0.70</priority></url>
+  <url><loc>https://balenta.com/integrations</loc><lastmod>2026-04-01</lastmod><changefreq>monthly</changefreq><priority>0.70</priority></url>
+  <url><loc>https://balenta.com/resources</loc><lastmod>2026-04-01</lastmod><changefreq>weekly</changefreq><priority>0.70</priority></url>
+
+  <url><loc>https://balenta.com/services</loc><lastmod>2026-04-01</lastmod><changefreq>weekly</changefreq><priority>0.90</priority></url>
+  <url><loc>https://balenta.com/services/bookkeeping</loc><lastmod>2026-04-01</lastmod><changefreq>weekly</changefreq><priority>0.90</priority></url>
+  <url><loc>https://balenta.com/services/bookkeeping/catch-up</loc><lastmod>2026-04-01</lastmod><changefreq>monthly</changefreq><priority>0.80</priority></url>
+  <url><loc>https://balenta.com/services/bookkeeping/cleanup</loc><lastmod>2026-04-01</lastmod><changefreq>monthly</changefreq><priority>0.80</priority></url>
+  <url><loc>https://balenta.com/services/bookkeeping/month-end-close</loc><lastmod>2026-04-01</lastmod><changefreq>monthly</changefreq><priority>0.80</priority></url>
+  <url><loc>https://balenta.com/services/bookkeeping/accounts-payable</loc><lastmod>2026-04-01</lastmod><changefreq>monthly</changefreq><priority>0.70</priority></url>
+  <url><loc>https://balenta.com/services/bookkeeping/accounts-receivable</loc><lastmod>2026-04-01</lastmod><changefreq>monthly</changefreq><priority>0.70</priority></url>
+
+  <url><loc>https://balenta.com/services/tax</loc><lastmod>2026-04-01</lastmod><changefreq>monthly</changefreq><priority>0.90</priority></url>
+  <url><loc>https://balenta.com/services/tax/sales-tax</loc><lastmod>2026-04-01</lastmod><changefreq>monthly</changefreq><priority>0.80</priority></url>
+  <url><loc>https://balenta.com/services/tax/estimated-taxes</loc><lastmod>2026-04-01</lastmod><changefreq>monthly</changefreq><priority>0.70</priority></url>
+  <url><loc>https://balenta.com/services/tax/irs-notice-help</loc><lastmod>2026-04-01</lastmod><changefreq>monthly</changefreq><priority>0.70</priority></url>
+
+  <url><loc>https://balenta.com/services/payroll</loc><lastmod>2026-04-01</lastmod><changefreq>monthly</changefreq><priority>0.80</priority></url>
+  <url><loc>https://balenta.com/services/cfo</loc><lastmod>2026-04-01</lastmod><changefreq>monthly</changefreq><priority>0.80</priority></url>
+  <url><loc>https://balenta.com/services/cfo/kpi-dashboards</loc><lastmod>2026-04-01</lastmod><changefreq>monthly</changefreq><priority>0.70</priority></url>
+  <url><loc>https://balenta.com/services/cfo/cash-flow-forecasting</loc><lastmod>2026-04-01</lastmod><changefreq>monthly</changefreq><priority>0.70</priority></url>
+
+  <url><loc>https://balenta.com/industries</loc><lastmod>2026-04-01</lastmod><changefreq>monthly</changefreq><priority>0.80</priority></url>
+  <url><loc>https://balenta.com/industries/agencies</loc><lastmod>2026-04-01</lastmod><changefreq>monthly</changefreq><priority>0.80</priority></url>
+  <url><loc>https://balenta.com/industries/startups</loc><lastmod>2026-04-01</lastmod><changefreq>monthly</changefreq><priority>0.80</priority></url>
+  <url><loc>https://balenta.com/industries/saas</loc><lastmod>2026-04-01</lastmod><changefreq>monthly</changefreq><priority>0.80</priority></url>
+  <url><loc>https://balenta.com/industries/ecommerce</loc><lastmod>2026-04-01</lastmod><changefreq>monthly</changefreq><priority>0.80</priority></url>
+
+  <url><loc>https://balenta.com/legal/privacy-policy</loc><lastmod>2026-04-01</lastmod><changefreq>yearly</changefreq><priority>0.30</priority></url>
+  <url><loc>https://balenta.com/legal/terms-of-service</loc><lastmod>2026-04-01</lastmod><changefreq>yearly</changefreq><priority>0.30</priority></url>
+  <url><loc>https://balenta.com/legal/disclaimer</loc><lastmod>2026-04-01</lastmod><changefreq>yearly</changefreq><priority>0.30</priority></url>
+
+</urlset>

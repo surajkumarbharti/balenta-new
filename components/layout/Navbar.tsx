@@ -36,9 +36,44 @@ export default function Navbar() {
         <div className="flex items-center justify-between w-full max-w-[1360px] mx-auto">
 
           {/* Logo */}
-          <Link href="/" className="font-['Syne'] text-2xl font-black grad-text flex-shrink-0 select-none">
-            Balenta
-          </Link>
+          <Link href="/" className="flex-shrink-0 select-none flex items-center gap-3">
+  {/* Icon mark */}
+  <svg width="42" height="42" viewBox="0 0 42 42" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <rect width="42" height="42" rx="13" fill="url(#blt-grad)"/>
+    <rect x="9" y="30" width="6" height="9" rx="1.5" fill="white" opacity="0.55"/>
+    <rect x="19" y="22" width="6" height="17" rx="1.5" fill="white" opacity="0.75"/>
+    <rect x="29" y="12" width="6" height="27" rx="1.5" fill="white"/>
+    <path d="M9 26 L19 18 L29 10 L38 4" stroke="white" strokeWidth="1.5" strokeLinecap="round" strokeDasharray="2 3" opacity="0.45" fill="none"/>
+    <defs>
+      <linearGradient id="blt-grad" x1="0" y1="0" x2="42" y2="42" gradientUnits="userSpaceOnUse">
+        <stop stopColor="#00b896"/>
+        <stop offset="1" stopColor="#0ea5c9"/>
+      </linearGradient>
+    </defs>
+  </svg>
+  {/* Wordmark */}
+  <div className="flex flex-col leading-none">
+    <span style={{
+      fontFamily: "'Trebuchet MS', 'Century Gothic', sans-serif",
+      fontWeight: 700,
+      fontSize: '18px',
+      letterSpacing: '2px',
+      color: '#0f1f3d',
+    }}>
+      BALENTA
+    </span>
+    <span style={{
+      fontFamily: 'sans-serif',
+      fontWeight: 400,
+      fontSize: '7.5px',
+      letterSpacing: '2.5px',
+      color: '#00b896',
+      marginTop: '2px',
+    }}>
+      AI-POWERED ACCOUNTING
+    </span>
+  </div>
+</Link>
 
           {/* Desktop Nav */}
           <ul className="hidden lg:flex items-center gap-0">

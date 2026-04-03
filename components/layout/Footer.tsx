@@ -32,6 +32,7 @@ const FOOTER_LINKS = {
     ['Privacy Policy', '/legal/privacy-policy'],
     ['Terms of Service', '/legal/terms-of-service'],
     ['Disclaimer', '/legal/disclaimer'],
+    ['Sitemap', '/sitemap.xml'],
   ],
 }
 
